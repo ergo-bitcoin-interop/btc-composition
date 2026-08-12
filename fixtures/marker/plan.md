@@ -5,7 +5,7 @@ Status: PRE-FREEZE build. Grammar: marker-grammar-DRAFT.md revision v3 (2026-07-
 Pipeline position: PLAN. Revision history: v1 after 4-model adversarial review
 round (Groq, ChatGPT, Gemini, Claude Fable); v2 after ChatGPT review of plan +
 build prompt (12 findings, all adopted).
-Machine: programingPC, ~/Projects/btc-composition/
+Machine: dev workstation
 Consumer: Shannon's Scala test harness (sigmastate-native, per PR #1182 lane).
 
 ---
